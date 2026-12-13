@@ -37,6 +37,7 @@ root homepage has received the changes. Homepage asset and policy links use
 - CanLua68 privacy policy: `https://canlua.io.vn/privacy-policy/app-can-lua/`
 - Battery Alert: `https://canlua.io.vn/privacy-policy/app-battery-alert/`
 - Quản lý nhà trọ 68 (Motel): `https://canlua.io.vn/privacy-policy/app-motel/`
+- Sổ Đi Đám: `https://canlua.io.vn/privacy-policy/app-so-di-dam/`
 
 ## Adding New Apps
 
